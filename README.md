@@ -40,7 +40,11 @@ Project Structure
  ┣ 📜 style.css
  ┗ 📜 README.md
 
- Author:
+link:
+
+https://jones122903.github.io/periodic-table-ui/
+
+Author:
 
 Created by Terence Jones 
 
